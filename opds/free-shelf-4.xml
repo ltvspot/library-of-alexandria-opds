@@ -1,0 +1,1009 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/terms/" xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>urn:loa:opds:free-shelf:4</id><title>The Library of Alexandria: free classics (A-Z, page 4 of 5)</title><updated>2026-12-09T21:00:00Z</updated>
+<author><name>The Library of Alexandria</name><uri>https://libraryofalexandria.com</uri></author>
+<link rel="self" href="https://opds.libraryofalexandria.com/opds/free-shelf-4.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<link rel="start" href="https://opds.libraryofalexandria.com/opds/root.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<link rel="next" href="https://opds.libraryofalexandria.com/opds/free-shelf-5.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<link rel="previous" href="https://opds.libraryofalexandria.com/opds/free-shelf-3.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<entry><id>urn:loa:edition:top3500-12754</id><title>Mélusine</title><updated>2026-12-09T21:00:00Z</updated><author><name>Jean d&#x27;Arras</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/melusine" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/melusine-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-05730</id><title>Nana</title><updated>2026-12-09T21:00:00Z</updated><author><name>Émile Zola</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/nana" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/nana-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:n007455</id><title>Nationalism</title><updated>2026-12-09T21:00:00Z</updated><author><name>Rabindranath Tagore</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/nationalism" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/nationalism-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-02845</id><title>Nationalism</title><updated>2026-12-09T21:00:00Z</updated><author><name>Rabindranath Tagore</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/nationalism" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/nationalism-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00794</id><title>Nature</title><updated>2026-12-09T21:00:00Z</updated><author><name>Ralph Waldo Emerson</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/nature" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/nature-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-01438</id><title>New Atlantis</title><updated>2026-12-09T21:00:00Z</updated><author><name>Francis Bacon</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/new-atlantis" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/new-atlantis-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:n004087</id><title>New Grub Street</title><updated>2026-12-09T21:00:00Z</updated><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/new-grub-street" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/new-grub-street-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-02693</id><title>New Grub Street</title><updated>2026-12-09T21:00:00Z</updated><author><name>George Gissing</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/new-grub-street" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/new-grub-street-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-01958</id><title>The New Life (La Vita Nuova)</title><updated>2026-12-09T21:00:00Z</updated><author><name>Dante Alighieri</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-new-life-la-vita-nuova" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-new-life-la-vita-nuova-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-02978</id><title>News from Nowhere; Or, An Epoch of Rest</title><updated>2026-12-09T21:00:00Z</updated><author><name>William Morris</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/news-from-nowhere-or-an-epoch-of-rest" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/news-from-nowhere-or-an-epoch-of-rest-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00354</id><title>Nicholas Nickleby</title><updated>2026-12-09T21:00:00Z</updated><author><name>Charles Dickens</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/nicholas-nickleby" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/nicholas-nickleby-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-12321</id><title>Niels Lyhne</title><updated>2026-12-09T21:00:00Z</updated><author><name>Jens Peter Jacobsen</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/niels-lyhne" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/niels-lyhne-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-03725</id><title>Night and Day</title><updated>2026-12-09T21:00:00Z</updated><author><name>Virginia Woolf</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/night-and-day" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/night-and-day-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-07664</id><title>Night Pieces</title><updated>2026-12-09T21:00:00Z</updated><author><name>E. T. A. Hoffmann</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/night-pieces" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/night-pieces-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00894</id><title>Nil Darpan; or, The Indigo Planting Mirror, A Drama</title><updated>2026-12-09T21:00:00Z</updated><author><name>Dinabandhu Mitra</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/nil-darpan-or-the-indigo-planting-mirror-a-drama" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/nil-darpan-or-the-indigo-planting-mirror-a-drama-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-02757</id><title>Ninety-Three</title><updated>2026-12-09T21:00:00Z</updated><author><name>Victor Hugo</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/ninety-three" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/ninety-three-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-10839</id><title>No Clue!</title><updated>2026-12-09T21:00:00Z</updated><author><name>James Hay</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/no-clue" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/no-clue-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-02872</id><title>Nobody&#x27;s Boy</title><updated>2026-12-09T21:00:00Z</updated><author><name>Hector Malot</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/nobodys-boy" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/nobodys-boy-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00065</id><title>Noli Me Tangere</title><updated>2026-12-09T21:00:00Z</updated><author><name>José Rizal</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/noli-me-tangere" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/noli-me-tangere-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-03410</id><title>Norse Mythology</title><updated>2026-12-09T21:00:00Z</updated><author><name>Rasmus Björn Anderson</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/norse-mythology" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/norse-mythology-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00191</id><title>North and South</title><updated>2026-12-09T21:00:00Z</updated><author><name>Elizabeth Gaskell</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/north-and-south" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/north-and-south-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00083</id><title>Northanger Abbey</title><updated>2026-12-09T21:00:00Z</updated><author><name>Jane Austen</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/northanger-abbey" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/northanger-abbey-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-11517</id><title>Northern Lights</title><updated>2026-12-09T21:00:00Z</updated><author><name>Gilbert Parker</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/northern-lights" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/northern-lights-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-01922</id><title>Nostromo: A Tale of the Seaboard</title><updated>2026-12-09T21:00:00Z</updated><author><name>Joseph Conrad</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/nostromo-a-tale-of-the-seaboard" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/nostromo-a-tale-of-the-seaboard-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-08491</id><title>The Notebooks of Malte Laurids Brigge</title><updated>2026-12-09T21:00:00Z</updated><author><name>Rainer Maria Rilke</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-notebooks-of-malte-laurids-brigge" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-notebooks-of-malte-laurids-brigge-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00632</id><title>Notes from the Underground</title><updated>2026-12-09T21:00:00Z</updated><author><name>Fyodor Dostoyevsky</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/notes-from-the-underground" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/notes-from-the-underground-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-03022</id><title>Novum Organum</title><updated>2026-12-09T21:00:00Z</updated><author><name>Francis Bacon</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/novum-organum" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/novum-organum-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-04528</id><title>The Nursery Rhyme Book</title><updated>2026-12-09T21:00:00Z</updated><author><name>Andrew Lang (editor)</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-nursery-rhyme-book" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-nursery-rhyme-book-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-02712</id><title>O Pioneers!</title><updated>2026-12-09T21:00:00Z</updated><author><name>Willa Cather</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/o-pioneers" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/o-pioneers-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-03850</id><title>Oblomov</title><updated>2026-12-09T21:00:00Z</updated><author><name>Ivan Aleksandrovich Goncharov</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/oblomov" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/oblomov-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00704</id><title>Observations upon the Prophecies of Daniel, and the Apocalypse of St. John</title><updated>2026-12-09T21:00:00Z</updated><author><name>Isaac Newton</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/observations-upon-the-prophecies-of-daniel-and-the-apocalypse-of-st-john" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/observations-upon-the-prophecies-of-daniel-and-the-apocalypse-of-st-john-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00281</id><title>The Odyssey</title><updated>2026-12-09T21:00:00Z</updated><author><name>Homer</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-odyssey" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-odyssey-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00461</id><title>Off on a Comet! A Journey Through Planetary Space</title><updated>2026-12-09T21:00:00Z</updated><author><name>Jules Verne</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/off-on-a-comet-a-journey-through-planetary-space" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/off-on-a-comet-a-journey-through-planetary-space-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-04043</id><title>Old-Time Gardens, Newly Set Forth</title><updated>2026-12-09T21:00:00Z</updated><author><name>Alice Morse Earle</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/old-time-gardens-newly-set-forth" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/old-time-gardens-newly-set-forth-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-10750</id><title>Omega: The Last Days of the World</title><updated>2026-12-09T21:00:00Z</updated><author><name>Camille Flammarion</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/omega-the-last-days-of-the-world" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/omega-the-last-days-of-the-world-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00712</id><title>Omens and Superstitions of Southern India</title><updated>2026-12-09T21:00:00Z</updated><author><name>Edgar Thurston</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/omens-and-superstitions-of-southern-india" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/omens-and-superstitions-of-southern-india-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-13528</id><title>Omphalos</title><updated>2026-12-09T21:00:00Z</updated><author><name>Philip Henry Gosse</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/omphalos" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/omphalos-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:n005863</id><title>On Heroes, Hero-Worship, and the Heroic in History</title><updated>2026-12-09T21:00:00Z</updated><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/on-heroes-hero-worship-and-the-heroic-in-history" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/on-heroes-hero-worship-and-the-heroic-in-history-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00757</id><title>On Heroes, Hero-Worship, and the Heroic in History</title><updated>2026-12-09T21:00:00Z</updated><author><name>Thomas Carlyle</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/on-heroes-hero-worship-and-the-heroic-in-history" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/on-heroes-hero-worship-and-the-heroic-in-history-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00643</id><title>On Liberty</title><updated>2026-12-09T21:00:00Z</updated><author><name>John Stuart Mill</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/on-liberty" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/on-liberty-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:sw-r566361</id><title>On Love</title><updated>2026-12-09T21:00:00Z</updated><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/on-love" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/on-love-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:m-r566361</id><title>On Love</title><updated>2026-12-09T21:00:00Z</updated><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/on-love" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/on-love-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:r566361</id><title>On Love</title><updated>2026-12-09T21:00:00Z</updated><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/on-love" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/on-love-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00478</id><title>On Love</title><updated>2026-12-09T21:00:00Z</updated><author><name>Stendhal</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/on-love" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/on-love-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00964</id><title>On the Duty of Civil Disobedience</title><updated>2026-12-09T21:00:00Z</updated><author><name>Henry David Thoreau</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/on-the-duty-of-civil-disobedience" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/on-the-duty-of-civil-disobedience-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-01098</id><title>On the Nature of Things</title><updated>2026-12-09T21:00:00Z</updated><author><name>Titus Lucretius Carus</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/on-the-nature-of-things" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/on-the-nature-of-things-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00441</id><title>On the Principles of Political Economy, and Taxation</title><updated>2026-12-09T21:00:00Z</updated><author><name>David Ricardo</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/on-the-principles-of-political-economy-and-taxation" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/on-the-principles-of-political-economy-and-taxation-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-01272</id><title>On the Sublime</title><updated>2026-12-09T21:00:00Z</updated><author><name>Longinus</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/on-the-sublime" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/on-the-sublime-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-10709</id><title>One of Ours</title><updated>2026-12-09T21:00:00Z</updated><author><name>Willa Cather</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/one-of-ours" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/one-of-ours-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-03249</id><title>One of the Six Hundred: A Novel</title><updated>2026-12-09T21:00:00Z</updated><author><name>James Grant</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/one-of-the-six-hundred-a-novel" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/one-of-the-six-hundred-a-novel-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00772</id><title>One Thousand Ways to Make Money</title><updated>2026-12-09T21:00:00Z</updated><author><name>Page Fox</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/one-thousand-ways-to-make-money" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/one-thousand-ways-to-make-money-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00397</id><title>One Woman&#x27;s Life</title><updated>2026-12-09T21:00:00Z</updated><author><name>Robert Herrick</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/one-womans-life" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/one-womans-life-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-01610</id><title>Orthodoxy</title><updated>2026-12-09T21:00:00Z</updated><author><name>G. K. Chesterton</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/orthodoxy" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/orthodoxy-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00394</id><title>Othello, the Moor of Venice</title><updated>2026-12-09T21:00:00Z</updated><author><name>William Shakespeare</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/othello-the-moor-of-venice" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/othello-the-moor-of-venice-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00866</id><title>Oubei Poetry Talks</title><updated>2026-12-09T21:00:00Z</updated><author><name>Yi Zhao</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/oubei-poetry-talks" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/oubei-poetry-talks-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-01012</id><title>Our Mutual Friend</title><updated>2026-12-09T21:00:00Z</updated><author><name>Charles Dickens</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/our-mutual-friend" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/our-mutual-friend-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:n011386</id><title>Out of Time&#x27;s Abyss</title><updated>2026-12-09T21:00:00Z</updated><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/out-of-time-s-abyss" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/out-of-time-s-abyss-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00507</id><title>Out of Time&#x27;s Abyss</title><updated>2026-12-09T21:00:00Z</updated><author><name>Edgar Rice Burroughs</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/out-of-time-s-abyss" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/out-of-time-s-abyss-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:n012165</id><title>The Outcry</title><updated>2026-12-09T21:00:00Z</updated><author><name>Henry James</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-outcry" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-outcry-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-10034</id><title>The Outcry</title><updated>2026-12-09T21:00:00Z</updated><author><name>Henry James</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-outcry" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-outcry-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-02330</id><title>Ozma of Oz</title><updated>2026-12-09T21:00:00Z</updated><author><name>L. Frank Baum</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/ozma-of-oz" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/ozma-of-oz-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-01608</id><title>Pamela, or Virtue Rewarded</title><updated>2026-12-09T21:00:00Z</updated><author><name>Samuel Richardson</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/pamela-or-virtue-rewarded" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/pamela-or-virtue-rewarded-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-06288</id><title>Pan</title><updated>2026-12-09T21:00:00Z</updated><author><name>Knut Hamsun</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/pan" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/pan-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-01634</id><title>Pan Tadeusz; or, The Last Foray in Lithuania</title><updated>2026-12-09T21:00:00Z</updated><author><name>Adam Mickiewicz</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/pan-tadeusz-or-the-last-foray-in-lithuania" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/pan-tadeusz-or-the-last-foray-in-lithuania-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00662</id><title>Paradise Lost</title><updated>2026-12-09T21:00:00Z</updated><author><name>John Milton</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/paradise-lost" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/paradise-lost-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-03933</id><title>Paradise Regained</title><updated>2026-12-09T21:00:00Z</updated><author><name>John Milton</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/paradise-regained" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/paradise-regained-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-14649</id><title>Pascal</title><updated>2026-12-09T21:00:00Z</updated><author><name>John Tulloch</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/pascal" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/pascal-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-02236</id><title>Paul Clifford</title><updated>2026-12-09T21:00:00Z</updated><author><name>Edward Bulwer-Lytton</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/paul-clifford" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/paul-clifford-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:n009336</id><title>Penrod</title><updated>2026-12-09T21:00:00Z</updated><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/penrod" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/penrod-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00677</id><title>Penrod</title><updated>2026-12-09T21:00:00Z</updated><author><name>Booth Tarkington</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/penrod" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/penrod-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:n010387</id><title>The People of the Abyss</title><updated>2026-12-09T21:00:00Z</updated><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-people-of-the-abyss" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-people-of-the-abyss-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-03940</id><title>The People of the Abyss</title><updated>2026-12-09T21:00:00Z</updated><author><name>Jack London</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-people-of-the-abyss" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-people-of-the-abyss-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-09245</id><title>The Perfume of the Lady in Black</title><updated>2026-12-09T21:00:00Z</updated><author><name>Gaston Leroux</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-perfume-of-the-lady-in-black" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-perfume-of-the-lady-in-black-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00810</id><title>Perpetual Peace: A Philosophical Essay</title><updated>2026-12-09T21:00:00Z</updated><author><name>Immanuel Kant</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/perpetual-peace-a-philosophical-essay" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/perpetual-peace-a-philosophical-essay-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-03273</id><title>Personal Memoirs of P. H. Sheridan, General, United States Army</title><updated>2026-12-09T21:00:00Z</updated><author><name>Philip Henry Sheridan</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/personal-memoirs-of-p-h-sheridan-general-united-states-army" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/personal-memoirs-of-p-h-sheridan-general-united-states-army-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00155</id><title>Persuasion</title><updated>2026-12-09T21:00:00Z</updated><author><name>Jane Austen</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/persuasion" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/persuasion-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-10940</id><title>Peter</title><updated>2026-12-09T21:00:00Z</updated><author><name>Francis Hopkinson Smith</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/peter" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/peter-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00146</id><title>Peter Pan</title><updated>2026-12-09T21:00:00Z</updated><author><name>J. M. Barrie</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/peter-pan" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/peter-pan-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-03025</id><title>Peter Pan in Kensington Gardens</title><updated>2026-12-09T21:00:00Z</updated><author><name>J. M. Barrie</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/peter-pan-in-kensington-gardens" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/peter-pan-in-kensington-gardens-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00888</id><title>Phaedo</title><updated>2026-12-09T21:00:00Z</updated><author><name>Plato</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/phaedo" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/phaedo-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00703</id><title>Phaedrus</title><updated>2026-12-09T21:00:00Z</updated><author><name>Plato</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/phaedrus" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/phaedrus-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00456</id><title>Phallic Worship</title><updated>2026-12-09T21:00:00Z</updated><author><name>Hargrave Jennings</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/phallic-worship" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/phallic-worship-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-01367</id><title>Phantastes: A Faerie Romance for Men and Women</title><updated>2026-12-09T21:00:00Z</updated><author><name>George MacDonald</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/phantastes-a-faerie-romance-for-men-and-women" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/phantastes-a-faerie-romance-for-men-and-women-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00183</id><title>The Phantom of the Opera</title><updated>2026-12-09T21:00:00Z</updated><author><name>Gaston Leroux</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-phantom-of-the-opera" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-phantom-of-the-opera-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-04613</id><title>Phenomenology of Spirit</title><updated>2026-12-09T21:00:00Z</updated><author><name>Georg Wilhelm Friedrich Hegel</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/phenomenology-of-spirit" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/phenomenology-of-spirit-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-03575</id><title>Philebus</title><updated>2026-12-09T21:00:00Z</updated><author><name>Plato</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/philebus" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/philebus-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00016</id><title>The Pickwick Papers</title><updated>2026-12-09T21:00:00Z</updated><author><name>Charles Dickens</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-pickwick-papers" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-pickwick-papers-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00031</id><title>The Picture of Dorian Gray</title><updated>2026-12-09T21:00:00Z</updated><author><name>Oscar Wilde</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-picture-of-dorian-gray" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-picture-of-dorian-gray-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:m-n005324</id><title>Pierre and Jean</title><updated>2026-12-09T21:00:00Z</updated><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/pierre-and-jean" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/pierre-and-jean-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:n005324</id><title>Pierre and Jean</title><updated>2026-12-09T21:00:00Z</updated><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/pierre-and-jean" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/pierre-and-jean-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-06986</id><title>Pierre and Jean</title><updated>2026-12-09T21:00:00Z</updated><author><name>Guy de Maupassant</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/pierre-and-jean" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/pierre-and-jean-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-03002</id><title>Pierre; or The Ambiguities</title><updated>2026-12-09T21:00:00Z</updated><author><name>Herman Melville</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/pierre-or-the-ambiguities" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/pierre-or-the-ambiguities-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:n009780</id><title>Pierre; or, The Ambiguities</title><updated>2026-12-09T21:00:00Z</updated><author><name>Herman Melville</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/pierre-or-the-ambiguities" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/pierre-or-the-ambiguities-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:r076362</id><title>The Pirate</title><updated>2026-12-09T21:00:00Z</updated><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-pirate" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-pirate-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:m-r076362</id><title>The Pirate</title><updated>2026-12-09T21:00:00Z</updated><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-pirate" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-pirate-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-05748</id><title>The Pirate</title><updated>2026-12-09T21:00:00Z</updated><author><name>Walter Scott</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-pirate" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-pirate-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:forbidden-00060</id><title>Pistis Sophia</title><updated>2026-12-09T21:00:00Z</updated><author><name>Attributed to Valentinian Gnostics</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/loa-pistis-sophia" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/loa-pistis-sophia-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-01271</id><title>Plant Lore, Legends, and Lyrics</title><updated>2026-12-09T21:00:00Z</updated><author><name>Richard Folkard</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/plant-lore-legends-and-lyrics" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/plant-lore-legends-and-lyrics-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-02928</id><title>Play-Making: A Manual of Craftsmanship</title><updated>2026-12-09T21:00:00Z</updated><author><name>William Archer</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/play-making-a-manual-of-craftsmanship" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/play-making-a-manual-of-craftsmanship-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00922</id><title>Plays by Anton Chekhov, Second Series</title><updated>2026-12-09T21:00:00Z</updated><author><name>Anton Pavlovich Chekhov</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/plays-by-anton-chekhov-second-series" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/plays-by-anton-chekhov-second-series-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-04870</id><title>Plays: Trifles, The People, Close the Book and Five Other Plays</title><updated>2026-12-09T21:00:00Z</updated><author><name>Susan Glaspell</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/plays-trifles-the-people-close-the-book-and-five-other-plays" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/plays-trifles-the-people-close-the-book-and-five-other-plays-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00364</id><title>Plutarch&#x27;s Morals</title><updated>2026-12-09T21:00:00Z</updated><author><name>Plutarch</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/plutarchs-morals" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/plutarchs-morals-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00724</id><title>Poems</title><updated>2026-12-09T21:00:00Z</updated><author><name>Victor Hugo</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/poems" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/poems-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-01965</id><title>Poems</title><updated>2026-12-09T21:00:00Z</updated><author><name>Ralph Waldo Emerson</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/poems-emerson" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/poems-emerson-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-02058</id><title>Poems</title><updated>2026-12-09T21:00:00Z</updated><author><name>W. B. Yeats</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/poems-yeats" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/poems-yeats-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-02290</id><title>Poems</title><updated>2026-12-09T21:00:00Z</updated><author><name>Christina Georgina Rossetti</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/poems-rossetti" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/poems-rossetti-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00735</id><title>Poems and Songs of Robert Burns</title><updated>2026-12-09T21:00:00Z</updated><author><name>Robert Burns</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/poems-and-songs-of-robert-burns" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/poems-and-songs-of-robert-burns-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-02530</id><title>Poems by Adam Lindsay Gordon</title><updated>2026-12-09T21:00:00Z</updated><author><name>Adam Lindsay Gordon</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/poems-by-adam-lindsay-gordon" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/poems-by-adam-lindsay-gordon-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-04344</id><title>Poems by Currer, Ellis, and Acton Bell</title><updated>2026-12-09T21:00:00Z</updated><author><name>Charlotte Brontë; Anne Brontë; Emily Brontë</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/poems-by-currer-ellis-and-acton-bell" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/poems-by-currer-ellis-and-acton-bell-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-01307</id><title>Poems Every Child Should Know</title><updated>2026-12-09T21:00:00Z</updated><author><name>Mary E. Burt (editor)</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/poems-every-child-should-know" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/poems-every-child-should-know-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-01030</id><title>Poems on Various Subjects, Religious and Moral</title><updated>2026-12-09T21:00:00Z</updated><author><name>Phillis Wheatley</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/poems-on-various-subjects-religious-and-moral" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/poems-on-various-subjects-religious-and-moral-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00770</id><title>The Poetics of Aristotle</title><updated>2026-12-09T21:00:00Z</updated><author><name>Aristotle</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-poetics-of-aristotle" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-poetics-of-aristotle-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00352</id><title>Pollyanna</title><updated>2026-12-09T21:00:00Z</updated><author><name>Eleanor H. Porter</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/pollyanna" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/pollyanna-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:r013857</id><title>Poor Folk</title><updated>2026-12-09T21:00:00Z</updated><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/poor-folk" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/poor-folk-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:m-r013857</id><title>Poor Folk</title><updated>2026-12-09T21:00:00Z</updated><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/poor-folk" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/poor-folk-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-01783</id><title>Poor Folk</title><updated>2026-12-09T21:00:00Z</updated><author><name>Fyodor Dostoyevsky</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/poor-folk" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/poor-folk-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-03599</id><title>Popular Rhymes and Nursery Tales</title><updated>2026-12-09T21:00:00Z</updated><author><name>James Orchard Halliwell-Phillipps</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/popular-rhymes-and-nursery-tales" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/popular-rhymes-and-nursery-tales-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-03611</id><title>The Posthumous Memoirs of Brás Cubas</title><updated>2026-12-09T21:00:00Z</updated><author><name>Machado de Assis</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-posthumous-memoirs-of-bras-cubas" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-posthumous-memoirs-of-bras-cubas-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00853</id><title>Pragmatism: A New Name for Some Old Ways of Thinking</title><updated>2026-12-09T21:00:00Z</updated><author><name>William James</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/pragmatism-a-new-name-for-some-old-ways-of-thinking" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/pragmatism-a-new-name-for-some-old-ways-of-thinking-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-03046</id><title>Preface to Shakespeare</title><updated>2026-12-09T21:00:00Z</updated><author><name>Samuel Johnson</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/preface-to-shakespeare" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/preface-to-shakespeare-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00027</id><title>Pride and Prejudice</title><updated>2026-12-09T21:00:00Z</updated><author><name>Jane Austen</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/pride-and-prejudice" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/pride-and-prejudice-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-01360</id><title>Pride and Prejudice: A Play</title><updated>2026-12-09T21:00:00Z</updated><author><name>Mrs. Steele MacKaye (adapted from the novel by Jane Austen)</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/pride-and-prejudice-a-play" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/pride-and-prejudice-a-play-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00335</id><title>The Prince</title><updated>2026-12-09T21:00:00Z</updated><author><name>Niccolò Machiavelli</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-prince" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-prince-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00069</id><title>The Prince and the Pauper</title><updated>2026-12-09T21:00:00Z</updated><author><name>Mark Twain</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-prince-and-the-pauper" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-prince-and-the-pauper-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:n002282</id><title>The Princess</title><updated>2026-12-09T21:00:00Z</updated><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-princess" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-princess-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:m-n002282</id><title>The Princess</title><updated>2026-12-09T21:00:00Z</updated><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-princess" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-princess-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:m-r509835</id><title>The Princess</title><updated>2026-12-09T21:00:00Z</updated><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-princess" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-princess-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-01838</id><title>The Princess</title><updated>2026-12-09T21:00:00Z</updated><author><name>Alfred, Lord Tennyson</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-princess" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-princess-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-01339</id><title>The Princess and the Goblin</title><updated>2026-12-09T21:00:00Z</updated><author><name>George MacDonald</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-princess-and-the-goblin" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-princess-and-the-goblin-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-04027</id><title>The Princess of Cleves</title><updated>2026-12-09T21:00:00Z</updated><author><name>Madame de La Fayette</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-princess-of-cleves" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-princess-of-cleves-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-12394</id><title>The Prodigal Son</title><updated>2026-12-09T21:00:00Z</updated><author><name>Hall Caine</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-prodigal-son" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-prodigal-son-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-04233</id><title>The Professor</title><updated>2026-12-09T21:00:00Z</updated><author><name>Charlotte Brontë</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-professor" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-professor-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-07593</id><title>Professor Filth</title><updated>2026-12-09T21:00:00Z</updated><author><name>Heinrich Mann</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/professor-filth" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/professor-filth-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:n006600</id><title>The Prophet</title><updated>2026-12-09T21:00:00Z</updated><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-prophet" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-prophet-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:r246026</id><title>The Prophet</title><updated>2026-12-09T21:00:00Z</updated><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-prophet" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-prophet-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:m-n006600</id><title>The Prophet</title><updated>2026-12-09T21:00:00Z</updated><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-prophet" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-prophet-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:m-r246026</id><title>The Prophet</title><updated>2026-12-09T21:00:00Z</updated><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-prophet" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-prophet-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00630</id><title>The Prophet</title><updated>2026-12-09T21:00:00Z</updated><author><name>Kahlil Gibran</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-prophet" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-prophet-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-01746</id><title>Protagoras</title><updated>2026-12-09T21:00:00Z</updated><author><name>Plato</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/protagoras" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/protagoras-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-01771</id><title>Proverbs on Women, Friendship, Love, and Marriage</title><updated>2026-12-09T21:00:00Z</updated><author><name>P.-M. Quitard</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/proverbs-on-women-friendship-love-and-marriage" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/proverbs-on-women-friendship-love-and-marriage-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-03172</id><title>Psychopathology of Everyday Life</title><updated>2026-12-09T21:00:00Z</updated><author><name>Sigmund Freud</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/psychopathology-of-everyday-life" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/psychopathology-of-everyday-life-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:m-n001524</id><title>Pygmalion</title><updated>2026-12-09T21:00:00Z</updated><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/pygmalion" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/pygmalion-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00086</id><title>Pygmalion</title><updated>2026-12-09T21:00:00Z</updated><author><name>Bernard Shaw</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/pygmalion" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/pygmalion-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-02729</id><title>Queen Victoria</title><updated>2026-12-09T21:00:00Z</updated><author><name>Lytton Strachey</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/queen-victoria" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/queen-victoria-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-04679</id><title>Quentin Durward</title><updated>2026-12-09T21:00:00Z</updated><author><name>Walter Scott</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/quentin-durward" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/quentin-durward-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-11387</id><title>Quincas Borba</title><updated>2026-12-09T21:00:00Z</updated><author><name>Machado de Assis</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/quincas-borba" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/quincas-borba-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-02370</id><title>Quo Vadis</title><updated>2026-12-09T21:00:00Z</updated><author><name>Henryk Sienkiewicz</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/quo-vadis" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/quo-vadis-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-03788</id><title>Ragged Dick, Or, Street Life in New York with the Boot-Blacks</title><updated>2026-12-09T21:00:00Z</updated><author><name>Horatio Alger Jr.</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/ragged-dick-or-street-life-in-new-york-with-the-boot-blacks" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/ragged-dick-or-street-life-in-new-york-with-the-boot-blacks-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00075</id><title>The Railway Children</title><updated>2026-12-09T21:00:00Z</updated><author><name>E. Nesbit</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-railway-children" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-railway-children-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:n009521</id><title>The Rainbow</title><updated>2026-12-09T21:00:00Z</updated><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-rainbow" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-rainbow-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-01704</id><title>The Rainbow</title><updated>2026-12-09T21:00:00Z</updated><author><name>D. H. Lawrence</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-rainbow" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-rainbow-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-01655</id><title>Rainbow Valley</title><updated>2026-12-09T21:00:00Z</updated><author><name>L. M. Montgomery</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/rainbow-valley" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/rainbow-valley-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-01320</id><title>Random Reminiscences of Men and Events</title><updated>2026-12-09T21:00:00Z</updated><author><name>John D. Rockefeller</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/random-reminiscences-of-men-and-events" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/random-reminiscences-of-men-and-events-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-02535</id><title>Rasselas, Prince of Abyssinia</title><updated>2026-12-09T21:00:00Z</updated><author><name>Samuel Johnson</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/rasselas-prince-of-abyssinia" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/rasselas-prince-of-abyssinia-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-04554</id><title>Rebecca of Sunnybrook Farm</title><updated>2026-12-09T21:00:00Z</updated><author><name>Kate Douglas Smith Wiggin</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/rebecca-of-sunnybrook-farm" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/rebecca-of-sunnybrook-farm-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-02506</id><title>Recollections and Letters of General Robert E. Lee</title><updated>2026-12-09T21:00:00Z</updated><author><name>Robert E. Lee</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/recollections-and-letters-of-general-robert-e-lee" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/recollections-and-letters-of-general-robert-e-lee-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-01321</id><title>Red Aces: Being Three Cases of Mr. Reeder</title><updated>2026-12-09T21:00:00Z</updated><author><name>Edgar Wallace</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/red-aces-being-three-cases-of-mr-reeder" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/red-aces-being-three-cases-of-mr-reeder-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-01330</id><title>The Red and the Black: A Chronicle of 1830</title><updated>2026-12-09T21:00:00Z</updated><author><name>Stendhal</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-red-and-the-black-a-chronicle-of-1830" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-red-and-the-black-a-chronicle-of-1830-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00205</id><title>The Red Badge of Courage: An Episode of the American Civil War</title><updated>2026-12-09T21:00:00Z</updated><author><name>Stephen Crane</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-red-badge-of-courage-an-episode-of-the-american-civil-wa" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-red-badge-of-courage-an-episode-of-the-american-civil-wa-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-01064</id><title>The Red Lily — Complete</title><updated>2026-12-09T21:00:00Z</updated><author><name>Anatole France</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-red-lily-complete" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-red-lily-complete-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:r090775</id><title>The Red Room</title><updated>2026-12-09T21:00:00Z</updated><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-red-room" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-red-room-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:m-r090775</id><title>The Red Room</title><updated>2026-12-09T21:00:00Z</updated><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-red-room" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-red-room-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-04684</id><title>The Red Room</title><updated>2026-12-09T21:00:00Z</updated><author><name>August Strindberg</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-red-room" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-red-room-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00486</id><title>Religion and Lust</title><updated>2026-12-09T21:00:00Z</updated><author><name>James Weir Jr.</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/religion-and-lust" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/religion-and-lust-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00383</id><title>Reminiscences of a Stock Operator</title><updated>2026-12-09T21:00:00Z</updated><author><name>Edwin Lefevre</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/reminiscences-of-a-stock-operator" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/reminiscences-of-a-stock-operator-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00283</id><title>The Republic</title><updated>2026-12-09T21:00:00Z</updated><author><name>Plato</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-republic" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-republic-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-01073</id><title>Resist Not Evil</title><updated>2026-12-09T21:00:00Z</updated><author><name>Clarence Darrow</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/resist-not-evil" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/resist-not-evil-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-02197</id><title>Resurrection</title><updated>2026-12-09T21:00:00Z</updated><author><name>Leo Tolstoy</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/resurrection" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/resurrection-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00843</id><title>Revelations of Divine Love</title><updated>2026-12-09T21:00:00Z</updated><author><name>Julian of Norwich</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/revelations-of-divine-love" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/revelations-of-divine-love-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-03053</id><title>The Revolt of the Angels</title><updated>2026-12-09T21:00:00Z</updated><author><name>Anatole France</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-revolt-of-the-angels" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-revolt-of-the-angels-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-06681</id><title>The Rider on the White Horse</title><updated>2026-12-09T21:00:00Z</updated><author><name>Theodor Storm</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-rider-on-the-white-horse" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-rider-on-the-white-horse-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-02876</id><title>Riders of the Purple Sage</title><updated>2026-12-09T21:00:00Z</updated><author><name>Zane Grey</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/riders-of-the-purple-sage" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/riders-of-the-purple-sage-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-06720</id><title>The Ring of the Nibelung</title><updated>2026-12-09T21:00:00Z</updated><author><name>Richard Wagner</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-ring-of-the-nibelung" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-ring-of-the-nibelung-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00081</id><title>Rip Van Winkle</title><updated>2026-12-09T21:00:00Z</updated><author><name>Washington Irving</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/rip-van-winkle" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/rip-van-winkle-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-11318</id><title>Ripening Seed</title><updated>2026-12-09T21:00:00Z</updated><author><name>Colette</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/ripening-seed" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/ripening-seed-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-13669</id><title>Rita</title><updated>2026-12-09T21:00:00Z</updated><author><name>Laura Elizabeth Howe Richards</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/rita" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/rita-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-02054</id><title>Ritual of the Order of the Eastern Star</title><updated>2026-12-09T21:00:00Z</updated><author><name>Unknown</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/ritual-of-the-order-of-the-eastern-star" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/ritual-of-the-order-of-the-eastern-star-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:r108409</id><title>The Road</title><updated>2026-12-09T21:00:00Z</updated><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-road" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-road-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:m-r108409</id><title>The Road</title><updated>2026-12-09T21:00:00Z</updated><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-road" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-road-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-10476</id><title>The Road</title><updated>2026-12-09T21:00:00Z</updated><author><name>Jack London</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-road" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-road-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-03535</id><title>The Road to Oz</title><updated>2026-12-09T21:00:00Z</updated><author><name>L. Frank Baum</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-road-to-oz" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-road-to-oz-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-02893</id><title>The Robbers</title><updated>2026-12-09T21:00:00Z</updated><author><name>Friedrich Schiller</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-robbers" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-robbers-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-13748</id><title>Robin Hood</title><updated>2026-12-09T21:00:00Z</updated><author><name>Paul Creswick</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/robin-hood-creswick" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/robin-hood-creswick-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-12003</id><title>Robin Redbreast</title><updated>2026-12-09T21:00:00Z</updated><author><name>Mrs. Molesworth</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/robin-redbreast" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/robin-redbreast-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-05624</id><title>Robur the Conqueror</title><updated>2026-12-09T21:00:00Z</updated><author><name>Jules Verne</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/robur-the-conqueror" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/robur-the-conqueror-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-01641</id><title>Romance of the Three Kingdoms</title><updated>2026-12-09T21:00:00Z</updated><author><name>Luo Guanzhong</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/romance-of-the-three-kingdoms" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/romance-of-the-three-kingdoms-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-01512</id><title>The Romance of Tristan and Iseult</title><updated>2026-12-09T21:00:00Z</updated><author><name>Joseph Bédier</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-romance-of-tristan-and-iseult" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-romance-of-tristan-and-iseult-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00011</id><title>Romeo and Juliet</title><updated>2026-12-09T21:00:00Z</updated><author><name>William Shakespeare</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/romeo-and-juliet" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/romeo-and-juliet-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:n012916</id><title>Room 13</title><updated>2026-12-09T21:00:00Z</updated><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/room-13" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/room-13-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-05714</id><title>Room 13</title><updated>2026-12-09T21:00:00Z</updated><author><name>Edgar Wallace</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/room-13" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/room-13-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-01103</id><title>The Rubaiyat of Omar Khayyam</title><updated>2026-12-09T21:00:00Z</updated><author><name>Omar Khayyam</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-rubaiyat-of-omar-khayyam" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-rubaiyat-of-omar-khayyam-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-05732</id><title>Rudin</title><updated>2026-12-09T21:00:00Z</updated><author><name>Ivan Turgenev</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/rudin" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/rudin-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-01632</id><title>Sacred Hymns from the German</title><updated>2026-12-09T21:00:00Z</updated><author><name>Frances Elizabeth Cox</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/sacred-hymns-from-the-german" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/sacred-hymns-from-the-german-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-02148</id><title>Sailing Alone Around the World</title><updated>2026-12-09T21:00:00Z</updated><author><name>Joshua Slocum</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/sailing-alone-around-the-world" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/sailing-alone-around-the-world-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-01734</id><title>The Saint</title><updated>2026-12-09T21:00:00Z</updated><author><name>Antonio Fogazzaro</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-saint" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-saint-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00367</id><title>Salomé: A Tragedy in One Act</title><updated>2026-12-09T21:00:00Z</updated><author><name>Oscar Wilde</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/salom-a-tragedy-in-one-act" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/salom-a-tragedy-in-one-act-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00539</id><title>Samantha Among the Brethren</title><updated>2026-12-09T21:00:00Z</updated><author><name>Marietta Holley</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/samantha-among-the-brethren" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/samantha-among-the-brethren-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-11734</id><title>Sanditon</title><updated>2026-12-09T21:00:00Z</updated><author><name>Jane Austen</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/sanditon" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/sanditon-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:m-n003295</id><title>Sarrasine</title><updated>2026-12-09T21:00:00Z</updated><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/sarrasine" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/sarrasine-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:n003295</id><title>Sarrasine</title><updated>2026-12-09T21:00:00Z</updated><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/sarrasine" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/sarrasine-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-04354</id><title>Sarrasine</title><updated>2026-12-09T21:00:00Z</updated><author><name>Honoré de Balzac</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/sarrasine" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/sarrasine-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-02975</id><title>Scaramouche: A Romance of the French Revolution</title><updated>2026-12-09T21:00:00Z</updated><author><name>Rafael Sabatini</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/scaramouche-a-romance-of-the-french-revolution" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/scaramouche-a-romance-of-the-french-revolution-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00289</id><title>The Scarlet Letter</title><updated>2026-12-09T21:00:00Z</updated><author><name>Nathaniel Hawthorne</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-scarlet-letter" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-scarlet-letter-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-01001</id><title>The Scarlet Pimpernel</title><updated>2026-12-09T21:00:00Z</updated><author><name>Baroness Orczy</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-scarlet-pimpernel" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-scarlet-pimpernel-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-01881</id><title>The Scholars</title><updated>2026-12-09T21:00:00Z</updated><author><name>Wu Jingzi</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-scholars" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-scholars-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-04300</id><title>Science and the Modern World</title><updated>2026-12-09T21:00:00Z</updated><author><name>Alfred North Whitehead</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/science-and-the-modern-world" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/science-and-the-modern-world-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00799</id><title>The Science of Getting Rich</title><updated>2026-12-09T21:00:00Z</updated><author><name>Wallace D. Wattles</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-science-of-getting-rich" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-science-of-getting-rich-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-03771</id><title>Scraps</title><updated>2026-12-09T21:00:00Z</updated><author><name>Lorenzo Stecchetti</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/scraps" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/scraps-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:n010232</id><title>The Sea Lady</title><updated>2026-12-09T21:00:00Z</updated><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-sea-lady" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-sea-lady-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-11428</id><title>The Sea Lady</title><updated>2026-12-09T21:00:00Z</updated><author><name>H. G. Wells</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-sea-lady" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-sea-lady-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-12407</id><title>Sea Urchins</title><updated>2026-12-09T21:00:00Z</updated><author><name>W. W. Jacobs</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/sea-urchins" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/sea-urchins-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00705</id><title>The Sea-Gull</title><updated>2026-12-09T21:00:00Z</updated><author><name>Anton Pavlovich Chekhov</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-sea-gull" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-sea-gull-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:n010385</id><title>The Sea-Wolf</title><updated>2026-12-09T21:00:00Z</updated><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-sea-wolf" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-sea-wolf-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-01568</id><title>The Sea-Wolf</title><updated>2026-12-09T21:00:00Z</updated><author><name>Jack London</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-sea-wolf" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-sea-wolf-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00636</id><title>Second Treatise of Government</title><updated>2026-12-09T21:00:00Z</updated><author><name>John Locke</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/second-treatise-of-government" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/second-treatise-of-government-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:r046452</id><title>The Secret Garden</title><updated>2026-12-09T21:00:00Z</updated><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-secret-garden" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-secret-garden-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:m-r046452</id><title>The Secret Garden</title><updated>2026-12-09T21:00:00Z</updated><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-secret-garden" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-secret-garden-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00152</id><title>The Secret Garden</title><updated>2026-12-09T21:00:00Z</updated><author><name>Frances Hodgson Burnett</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-secret-garden" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-secret-garden-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-02602</id><title>The Secret Sharer</title><updated>2026-12-09T21:00:00Z</updated><author><name>Joseph Conrad</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-secret-sharer" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-secret-sharer-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-13817</id><title>Seek and Find; Or, the Adventures of a Smart Boy</title><updated>2026-12-09T21:00:00Z</updated><author><name>Oliver Optic</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/seek-and-find-or-the-adventures-of-a-smart-boy" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/seek-and-find-or-the-adventures-of-a-smart-boy-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00448</id><title>Selected Works of Voltairine de Cleyre</title><updated>2026-12-09T21:00:00Z</updated><author><name>Voltairine de Cleyre</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/selected-works-of-voltairine-de-cleyre" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/selected-works-of-voltairine-de-cleyre-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-02074</id><title>Selections from the Writings of Kierkegaard</title><updated>2026-12-09T21:00:00Z</updated><author><name>Søren Kierkegaard</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/selections-from-the-writings-of-kierkegaard" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/selections-from-the-writings-of-kierkegaard-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-01126</id><title>Self Help; with Illustrations of Conduct and Perseverance</title><updated>2026-12-09T21:00:00Z</updated><author><name>Samuel Smiles</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/self-help-with-illustrations-of-conduct-and-perseverance" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/self-help-with-illustrations-of-conduct-and-perseverance-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00634</id><title>Sense and Sensibility</title><updated>2026-12-09T21:00:00Z</updated><author><name>Jane Austen</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/sense-and-sensibility" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/sense-and-sensibility-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-03584</id><title>Sesame and Lilies</title><updated>2026-12-09T21:00:00Z</updated><author><name>John Ruskin</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/sesame-and-lilies" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/sesame-and-lilies-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-06697</id><title>Seven Brothers</title><updated>2026-12-09T21:00:00Z</updated><author><name>Aleksis Kivi</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/seven-brothers" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/seven-brothers-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-03764</id><title>The Seventh Man</title><updated>2026-12-09T21:00:00Z</updated><author><name>Max Brand</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-seventh-man" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-seventh-man-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00445</id><title>Sex &amp; Character</title><updated>2026-12-09T21:00:00Z</updated><author><name>Otto Weininger</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/sex-character" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/sex-character-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-10529</id><title>The Shadow Line</title><updated>2026-12-09T21:00:00Z</updated><author><name>Joseph Conrad</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-shadow-line" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-shadow-line-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-02609</id><title>Shadowings</title><updated>2026-12-09T21:00:00Z</updated><author><name>Lafcadio Hearn</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/shadowings" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/shadowings-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:n006190</id><title>Shadows in the Moonlight</title><updated>2026-12-09T21:00:00Z</updated><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/shadows-in-the-moonlight" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/shadows-in-the-moonlight-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00559</id><title>Shadows in the Moonlight</title><updated>2026-12-09T21:00:00Z</updated><author><name>Robert E. Howard</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/shadows-in-the-moonlight" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/shadows-in-the-moonlight-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:n001761</id><title>Shakespeare&#x27;s sonnets</title><updated>2026-12-09T21:00:00Z</updated><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/shakespeares-sonnets" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/shakespeares-sonnets-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00995</id><title>Shakespeare&#x27;s Sonnets</title><updated>2026-12-09T21:00:00Z</updated><author><name>William Shakespeare</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/shakespeares-sonnets" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/shakespeares-sonnets-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-01393</id><title>Shakespeare’s Family</title><updated>2026-12-09T21:00:00Z</updated><author><name>Charlotte Carmichael Stopes</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/shakespeares-family" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/shakespeares-family-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:m-r512896</id><title>She</title><updated>2026-12-09T21:00:00Z</updated><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/she" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/she-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-01606</id><title>She</title><updated>2026-12-09T21:00:00Z</updated><author><name>H. Rider Haggard</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/she" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/she-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-02298</id><title>Shelters, Shacks and Shanties</title><updated>2026-12-09T21:00:00Z</updated><author><name>Daniel Carter Beard</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/shelters-shacks-and-shanties" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/shelters-shacks-and-shanties-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:forbidden-00083</id><title>The Shepherd of Hermas</title><updated>2026-12-09T21:00:00Z</updated><author><name>Attributed to Hermas</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/loa-the-shepherd-of-hermas" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/loa-the-shepherd-of-hermas-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:m-n002252</id><title>The Shooting Party</title><updated>2026-12-09T21:00:00Z</updated><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-shooting-party" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-shooting-party-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:n002252</id><title>The Shooting Party</title><updated>2026-12-09T21:00:00Z</updated><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-shooting-party" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-shooting-party-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-07492</id><title>The Shooting Party</title><updated>2026-12-09T21:00:00Z</updated><author><name>Anton Pavlovich Chekhov</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-shooting-party" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-shooting-party-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:m-r103140</id><title>Short Stories</title><updated>2026-12-09T21:00:00Z</updated><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/short-stories" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/short-stories-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-01101</id><title>Short Stories</title><updated>2026-12-09T21:00:00Z</updated><author><name>Fyodor Dostoyevsky</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/short-stories" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/short-stories-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-04293</id><title>Short Stories of Various Types</title><updated>2026-12-09T21:00:00Z</updated><author><name>Various Authors</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/short-stories-of-various-types" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/short-stories-of-various-types-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-04412</id><title>Short Studies on Great Subjects</title><updated>2026-12-09T21:00:00Z</updated><author><name>James Anthony Froude</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/short-studies-on-great-subjects" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/short-studies-on-great-subjects-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-10441</id><title>Sido &amp; The Tendrils of the Vine</title><updated>2026-12-09T21:00:00Z</updated><author><name>Colette</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/sido-the-tendrils-of-the-vine" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/sido-the-tendrils-of-the-vine-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-00071</id><title>The Sign of the Four</title><updated>2026-12-09T21:00:00Z</updated><author><name>Arthur Conan Doyle</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/the-sign-of-the-four" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/the-sign-of-the-four-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-01305</id><title>Silas Marner</title><updated>2026-12-09T21:00:00Z</updated><author><name>George Eliot</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/silas-marner" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/silas-marner-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+<entry><id>urn:loa:edition:top3500-11682</id><title>Simon</title><updated>2026-12-09T21:00:00Z</updated><author><name>J. Storer Clouston</name></author><dc:language>en</dc:language><dc:publisher>Library of Alexandria Press</dc:publisher>
+<link rel="alternate" href="https://libraryofalexandria.com/products/simon" type="text/html" title="Read online"/>
+<link rel="http://opds-spec.org/acquisition" href="https://libraryofalexandria.com/pages/simon-pdf" type="text/html" title="Get the free EPUB and PDF"/>
+</entry>
+</feed>

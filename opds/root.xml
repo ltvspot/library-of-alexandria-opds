@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/terms/" xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>urn:loa:opds:root</id><title>The Library of Alexandria</title><updated>2026-12-09T21:00:00Z</updated>
+<author><name>The Library of Alexandria</name><uri>https://libraryofalexandria.com</uri></author>
+<link rel="self" href="https://opds.libraryofalexandria.com/opds/root.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<link rel="start" href="https://opds.libraryofalexandria.com/opds/root.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<link rel="search" href="https://libraryofalexandria.com/search?q={searchTerms}" type="text/html"/>
+<entry><id>urn:loa:opds:free-shelf</id><title>Free classics, A-Z (1157 books, EPUB and PDF)</title><updated>2026-12-09T21:00:00Z</updated><content type="text">Modern editions from Library of Alexandria Press to download free in EPUB and PDF.</content><link rel="subsection" href="https://opds.libraryofalexandria.com/opds/free-shelf-1.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/></entry>
+</feed>
