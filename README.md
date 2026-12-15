@@ -20,3 +20,9 @@ Website: https://libraryofalexandria.com
 - **Open Catalogue (CSV/JSON, CC BY 4.0):** https://github.com/ltvspot/library-of-alexandria-catalogue · [Zenodo DOI](https://doi.org/10.5281/zenodo.24979992) · [Hugging Face](https://huggingface.co/datasets/loa-press/library-of-alexandria-catalogue)
 - **OPDS 1.2 E-Reader Feed:** https://opds.libraryofalexandria.com/opds/root.xml
 - **Read-Only MCP Server & API:** https://github.com/ltvspot/library-of-alexandria-mcp
+
+## Canonical Open-Data Mirrors (Verified 15 Dec 2026)
+- Zenodo DOI: https://doi.org/10.5281/zenodo.25072894
+- Hugging Face: https://huggingface.co/datasets/loa-press/library-of-alexandria-catalogue
+- OPDS 1.2 Feed: https://opds.libraryofalexandria.com/opds/root.xml
+- Linked Entity Map (Wikidata + Open Library JSON-LD): https://github.com/ltvspot/library-of-alexandria-catalogue/blob/main/entities/wikidata-openlibrary-entity-map.jsonld
